@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(188, 211, 203);
+}
+
+.exc-1 > p {
+    color: brown;
+}
+
+.exc-1 {
+    font-size: 32px;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cool-p {
+    color: rgb(0, 0, 0);
+    text-transform: lowercase;
+}
+
+.cool-div {
+    text-decoration: underline;
+    background-color: azure;
+}
+
+div[class*=element] {
+    font-size: 25px;
+    text-align: center;
+    padding: 25px 0;
+}
+
+div.element-1 {
+    font-size: 10px;
+    color: blue;
+}
+
+.element-2 {
+    background-color: brown;
+    color: aliceblue;
+}
+
+#element-3 {
+    text-decoration: line-through;
+    color: blueviolet;
+}
+
+.element-4 em {
+    color: brown ;
+}
+
+div.element-5 > p {
+    color:rgb(53, 53, 140);
+}
+
+.element-6 {
+    color: burlywood;
+}
+
+.element-7,.element-8 {
+    color: rgb(50, 129, 80);
+}
+
+span ~ p {
+    color: rgb(232, 151, 30);
+}
+
+div[class$=ment-10] {
+    color: rgb(204, 238, 84);
+}
